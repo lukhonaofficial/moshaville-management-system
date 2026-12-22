@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Meet the people and departments behind Moshaville Garden Lodge.">
+
+    <title>Our Staff | Moshaville Garden Lodge</title>
+
+    <!-- FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- ICONS -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- WEBSITE CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- STAFF PAGE STYLES -->
+    <style>
+        /* STAFF PAGE HERO */
+
+        .staff-hero {
+            min-height: 390px;
+            padding: 100px 8%;
+            background:
+                linear-gradient(rgba(13, 38, 31, 0.88), rgba(13, 38, 31, 0.94)),
+                url("../images/general/lodge-exterior.jpg") center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #fff;
+        }
+
+        .staff-hero-content {
+            max-width: 750px;
+        }
+
+        .staff-hero .eyebrow {
+            color: #C5A46D;
+            letter-spacing: 3px;
+            font-size: 11px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .staff-hero h1 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: clamp(42px, 6vw, 68px);
+            line-height: 1.15;
+            margin-bottom: 22px;
+        }
+
+        .staff-hero h1 em {
+            color: #C5A46D;
+            font-weight: 500;
+        }
+
+        .staff-hero p:last-child {
+            max-width: 620px;
+            margin: auto;
+            color: rgba(255,255,255,0.78);
+            line-height: 1.9;
+            font-size: 15px;
+        }
+
+        /* SECTION HEADINGS */
+
+        .staff-content-section {
+            padding: 90px 8%;
+        }
+
+        .staff-content-section.soft {
+            background: #F7F5EF;
+        }
+
+        .staff-content-section.dark {
+            background: #102B23;
+            color: #fff;
+        }
+
+        .staff-section-heading {
+            max-width: 700px;
+            margin: 0 auto 55px;
+            text-align: center;
+        }
+
+        .staff-section-heading .eyebrow {
+            color: #B99A62;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 2.5px;
+            margin-bottom: 15px;
+        }
+
+        .staff-section-heading h2 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: clamp(30px, 4vw, 43px);
+            color: #183D32;
+            margin-bottom: 16px;
+        }
+
+        .staff-section-heading p:last-child {
+            color: #777A70;
+            font-size: 14px;
+            line-height: 1.9;
+        }
+
+        .staff-content-section.dark .staff-section-heading h2 {
+            color: #fff;
+        }
+
+        .staff-content-section.dark .staff-section-heading p:last-child {
+            color: rgba(255,255,255,0.65);
+        }
+
+        /* LEADERSHIP PROFILE */
+
+        .staff-leadership-card {
+            max-width: 900px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: 340px 1fr;
+            background: #fff;
+            border: 1px solid #E3DED2;
+        }
+
+        .staff-leadership-image {
+            min-height: 350px;
+            background: linear-gradient(145deg, #183D32, #244F40);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #C5A46D;
+            font-size: 75px;
+        }
+
+        .staff-leadership-info {
+            padding: 45px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .staff-role-label {
+            color: #B99A62;
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+        }
+
+        .staff-leadership-info h3 {
+            color: #183D32;
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 32px;
+            margin-bottom: 16px;
+        }
+
+        .staff-leadership-info p:last-child {
+            color: #777A70;
+            line-height: 1.9;
+            font-size: 14px;
+        }
+
+        /* TEAM GRID */
+
+        .staff-team-grid {
+            max-width: 1100px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .staff-team-card {
+            background: #fff;
+            border: 1px solid #E3DED2;
+            text-align: center;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .staff-team-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(16,43,35,0.09);
+        }
+
+        .staff-team-photo {
+            height: 240px;
+            background: linear-gradient(145deg, #183D32, #244F40);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #C5A46D;
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 55px;
+        }
+
+        .staff-team-info {
+            padding: 27px 18px 30px;
+        }
+
+        .staff-team-info h3 {
+            font-family: 'Playfair Display', Georgia, serif;
+            color: #183D32;
+            font-size: 22px;
+            margin-bottom: 9px;
+        }
+
+        .staff-team-info p {
+            color: #A88A55;
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        /* DEPARTMENTS */
+
+        .staff-department-grid {
+            max-width: 1100px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+        }
+
+        .staff-department-card {
+            padding: 35px 20px;
+            background: #fff;
+            border: 1px solid #E3DED2;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .staff-department-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .staff-department-card i {
+            font-size: 27px;
+            color: #B99A62;
+            margin-bottom: 20px;
+        }
+
+        .staff-department-card h3 {
+            font-family: 'Playfair Display', Georgia, serif;
+            color: #183D32;
+            font-size: 20px;
+            margin-bottom: 12px;
+        }
+
+        .staff-department-card p {
+            color: #777A70;
+            font-size: 12px;
+            line-height: 1.8;
+        }
+
+        /* CLOSING SECTION */
+
+        .staff-closing {
+            padding: 80px 8%;
+            text-align: center;
+            background: #183D32;
+            color: #fff;
+        }
+
+        .staff-closing h2 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: clamp(30px, 4vw, 42px);
+            margin-bottom: 15px;
+        }
+
+        .staff-closing p {
+            color: rgba(255,255,255,0.72);
+            font-size: 14px;
+            margin-bottom: 28px;
+        }
+
+        .staff-closing .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 900px) {
+            .staff-department-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .staff-leadership-card {
+                grid-template-columns: 280px 1fr;
+            }
+        }
+
+        @media (max-width: 650px) {
+            .staff-hero {
+                min-height: 330px;
+                padding: 75px 7%;
+            }
+
+            .staff-content-section {
+                padding: 65px 6%;
+            }
+
+            .staff-leadership-card {
+                grid-template-columns: 1fr;
+            }
+
+            .staff-leadership-image {
+                min-height: 230px;
+            }
+
+            .staff-leadership-info {
+                padding: 30px;
+            }
+
+            .staff-team-grid {
+                grid-template-columns: 1fr;
+                max-width: 380px;
+            }
+
+            .staff-team-photo {
+                height: 260px;
+            }
+
+            .staff-department-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 12px;
+            }
+
+            .staff-department-card {
+                padding: 27px 12px;
+            }
+
+            .staff-closing {
+                padding: 65px 7%;
+            }
+        }
+    </style>
+
+</head>
+
+<body id="staff-top">
+
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <!-- HEADER -->
+    <header class="site-header" id="site-header">
+
+        <a class="brand" href="index.html#home"
+            aria-label="Moshaville Garden Lodge home">
+
+            <span class="brand-mark">M</span>
+
+            <span class="brand-name">
+                Moshaville
+                <small>GARDEN LODGE</small>
+            </span>
+
+        </a>
+
+        <button class="menu-toggle" type="button"
+            aria-label="Open navigation"
+            aria-controls="primary-navigation"
+            aria-expanded="false">
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </button>
+
+        <nav class="main-nav" id="primary-navigation"
+            aria-label="Main navigation">
+
+            <a href="index.html#home">Home</a>
+            <a href="index.html#about">Our Story</a>
+            <a href="index.html#accommodation">Stay</a>
+            <a href="index.html#experiences">Experiences</a>
+            <a href="index.html#events">Events</a>
+            <a href="index.html#catering">Dining</a>
+            <a href="index.html#day-visits">Day Visits</a>
+            <a href="staff.html" aria-current="page">Our Staff</a>
+            <a href="index.html#contact">Contact</a>
+
+        </nav>
+
+        <a class="nav-cta" href="reservations.html">
+            <span>BOOK YOUR VISIT</span>
+            <i class="fa-solid fa-arrow-up-right-from-square"
+                aria-hidden="true"></i>
+        </a>
+
+    </header>
+
+
+    <main id="main-content">
+
+        <!-- STAFF HERO -->
+        <section class="staff-hero">
+
+            <div class="staff-hero-content">
+
+                <p class="eyebrow">
+                    THE PEOPLE BEHIND THE EXPERIENCE
+                </p>
+
+                <h1>Meet the people<br><em>of Moshaville.</em></h1>
+
+                <p>
+                    Every memorable experience is made possible by people
+                    working together. Get to know the team and departments
+                    behind Moshaville Garden Lodge.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- LEADERSHIP -->
+        <section class="staff-content-section soft">
+
+            <div class="staff-section-heading">
+
+                <p class="eyebrow">LEADERSHIP</p>
+
+                <h2>Leading Moshaville</h2>
+
+                <p>
+                    The vision and leadership behind Moshaville Garden Lodge.
+                </p>
+
+            </div>
+
+
+            <article class="staff-leadership-card">
+
+                <div class="staff-leadership-image">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+
+                <div class="staff-leadership-info">
+
+                    <span class="staff-role-label">
+                        CEO &amp; Founder
+                    </span>
+
+                    <h3>Chipo Mavetera</h3>
+
+                    <p>
+                        Providing leadership and direction in the development
+                        and continued growth of Moshaville Garden Lodge.
+                    </p>
+
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- IT DEPARTMENT -->
+        <section class="staff-content-section">
+
+            <div class="staff-section-heading">
+
+                <p class="eyebrow">OUR TEAM</p>
+
+                <h2>Information Technology</h2>
+
+                <p>
+                    Supporting Moshaville through technology, digital
+                    solutions and information systems.
+                </p>
+
+            </div>
+
+
+            <div class="staff-team-grid">
+
+                <article class="staff-team-card">
+
+                    <div class="staff-team-photo">
+                        TR
+                    </div>
+
+                    <div class="staff-team-info">
+
+                        <h3>Thandiwe Radebe</h3>
+
+                        <p>IT Department</p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="staff-team-card">
+
+                    <div class="staff-team-photo">
+                        LM
+                    </div>
+
+                    <div class="staff-team-info">
+
+                        <h3>Lukhona Mpopomo</h3>
+
+                        <p>IT Department</p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="staff-team-card">
+
+                    <div class="staff-team-photo">
+                        KM
+                    </div>
+
+                    <div class="staff-team-info">
+
+                        <h3>Katleho Mbongo</h3>
+
+                        <p>IT Department</p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- DEPARTMENTS -->
+        <section class="staff-content-section soft">
+
+            <div class="staff-section-heading">
+
+                <p class="eyebrow">HOW WE WORK</p>
+
+                <h2>Our Departments</h2>
+
+                <p>
+                    Our different departments contribute to the daily
+                    operations and overall guest experience.
+                </p>
+
+            </div>
+
+
+            <div class="staff-department-grid">
+
+                <article class="staff-department-card">
+
+                    <i class="fa-solid fa-boxes-stacked"></i>
+
+                    <h3>Stock</h3>
+
+                    <p>
+                        Supporting stock organisation and inventory
+                        management.
+                    </p>
+
+                </article>
+
+
+                <article class="staff-department-card">
+
+                    <i class="fa-solid fa-martini-glass"></i>
+
+                    <h3>Beverages</h3>
+
+                    <p>
+                        Supporting beverage services and related operations.
+                    </p>
+
+                </article>
+
+
+                <article class="staff-department-card">
+
+                    <i class="fa-solid fa-utensils"></i>
+
+                    <h3>Kitchen</h3>
+
+                    <p>
+                        Contributing to food preparation and dining services.
+                    </p>
+
+                </article>
+
+
+                <article class="staff-department-card">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                    <h3>Protection</h3>
+
+                    <p>
+                        Supporting the safety and security of the lodge.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- CLOSING CTA -->
+        <section class="staff-closing">
+
+            <h2>We look forward to welcoming you.</h2>
+
+            <p>
+                Discover everything Moshaville Garden Lodge has to offer.
+            </p>
+
+            <a class="btn btn-gold" href="reservations.html">
+                Plan your visit
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- ORIGINAL MOSHAVILLE FOOTER -->
+    <footer class="site-footer" id="site-footer">
+
+        <div class="footer-main">
+
+            <!-- BRAND COLUMN -->
+            <div class="footer-brand-column">
+
+                <a class="brand brand-light footer-brand"
+                    href="index.html#home">
+
+                    <span class="brand-mark">M</span>
+
+                    <span class="brand-name">
+                        Moshaville
+                        <small>GARDEN LODGE</small>
+                    </span>
+
+                </a>
+
+                <p class="footer-description">
+                    A place to unwind, connect and celebrate.
+                    Discover accommodation, outdoor experiences
+                    and memorable occasions at Moshaville Garden Lodge.
+                </p>
+
+                <div class="footer-socials">
+
+                    <a href="https://www.facebook.com/share/1BuVwyib4s/?mibextid=wwXIfr"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Facebook">
+
+                        <i class="fa-brands fa-facebook-f"></i>
+
+                    </a>
+
+                    <a href="https://www.tiktok.com/@moshaville7?_r=1&_t=ZS-9C3hK4Aj9JS"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="TikTok">
+
+                        <i class="fa-brands fa-tiktok"></i>
+
+                    </a>
+
+                    <a href="https://wa.me/27837483419"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="WhatsApp">
+
+                        <i class="fa-brands fa-whatsapp"></i>
+
+                    </a>
+
+                </div>
+
+                <span class="footer-location">
+                    <i class="fa-solid fa-location-dot"></i>
+                    MOSHAVILLE GARDEN LODGE · SOUTH AFRICA
+                </span>
+
+            </div>
+
+
+            <!-- EXPLORE COLUMN -->
+            <div class="footer-links-column">
+
+                <p class="footer-heading">EXPLORE</p>
+
+                <a href="index.html#home">Home</a>
+                <a href="index.html#about">Our Story</a>
+                <a href="index.html#accommodation">Accommodation</a>
+                <a href="index.html#events">Events &amp; Halls</a>
+                <a href="index.html#experiences">Experiences</a>
+                <a href="staff.html">Our Staff</a>
+
+            </div>
+
+
+            <!-- EXPERIENCES COLUMN -->
+            <div class="footer-links-column">
+
+                <p class="footer-heading">EXPERIENCES</p>
+
+                <a href="index.html#day-visits">Day Visits</a>
+                <a href="index.html#catering">Catering &amp; Dining</a>
+                <a href="index.html#events">Celebrations</a>
+                <a href="index.html#accommodation">Long-Stay Accommodation</a>
+                <a href="index.html#contact">Contact &amp; Enquiries</a>
+
+            </div>
+
+
+            <!-- VISIT COLUMN -->
+            <div class="footer-visit-column">
+
+                <p class="footer-heading">PLAN YOUR VISIT</p>
+
+                <div class="footer-contact-item">
+
+                    <i class="fa-brands fa-whatsapp"></i>
+
+                    <div>
+                        <span>CALL OR WHATSAPP</span>
+
+                        <a href="https://wa.me/27837483419">
+                            +27 83 748 3419
+                        </a>
+                    </div>
+
+                </div>
+
+
+                <div class="footer-contact-item">
+
+                    <i class="fa-solid fa-clock"></i>
+
+                    <div>
+                        <span>DAY VISITS</span>
+                        <strong>Daily · 09:00–23:00</strong>
+                    </div>
+
+                </div>
+
+
+                <div class="footer-contact-item">
+
+                    <i class="fa-solid fa-calendar-check"></i>
+
+                    <div>
+                        <span>RESERVATIONS</span>
+                        <strong>Personal booking assistance</strong>
+                    </div>
+
+                </div>
+
+
+                <a href="reservations.html" class="footer-booking-btn">
+                    BOOK YOUR VISIT
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+            </div>
+
+
+            <!-- INTERACTIVE PHONE DEMO -->
+            <div class="footer-phone-column">
+
+                <div class="phone-intro">
+
+                    <span class="footer-heading">
+                        THE MOSHAVILLE EXPERIENCE
+                    </span>
+
+                    <h3>
+                        Explore us<br><em>on the go.</em>
+                    </h3>
+
+                    <p>
+                        Take a little tour of Moshaville.
+                        Discover the website experience right here.
+                    </p>
+
+                </div>
+
+
+                <div class="phone-demo-wrapper">
+
+                    <div class="phone-device">
+
+                        <div class="phone-side-button"></div>
+
+                        <div class="phone-frame">
+
+                            <div class="phone-camera"></div>
+
+                            <iframe
+                                src="mobile-demo.html"
+                                class="phone-screen"
+                                title="Interactive Moshaville mobile website demonstration"
+                                loading="lazy">
+                            </iframe>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="phone-caption">
+
+                        <span class="phone-live-dot"></span>
+
+                        INTERACTIVE WEBSITE PREVIEW
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOTER BOTTOM -->
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 Moshaville Garden Lodge.
+                All rights reserved.
+            </p>
+
+            <p class="footer-credit">
+                Powered by NAKHOLU TECHNOLOGIES (Pty) Ltd
+                <span>in partnership with</span>
+                KATRIX (Pty) Ltd.
+            </p>
+
+            <a href="#staff-top" class="footer-back-top">
+                BACK TO TOP
+                <i class="fa-solid fa-arrow-up"></i>
+            </a>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ORIGINAL WEBSITE JAVASCRIPT -->
+    <script src="../js/data.js"></script>
+    <script src="../js/main.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Make a reservation enquiry with Moshaville Garden Lodge.">
+
+    <title>Reservations | Moshaville Garden Lodge</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="subpage reservation-page">
+
+    <header class="site-header">
+
+        <a class="brand" href="index.html">
+            <span class="brand-mark">M</span>
+
+            <span>
+                Moshaville
+                <small>GARDEN LODGE</small>
+            </span>
+        </a>
+
+        <a class="nav-cta" href="index.html">
+            <i class="fas fa-arrow-left"></i>
+            Back to website
+        </a>
+
+    </header>
+
+
+    <main class="reservation-wrapper">
+
+        <section class="reservation-intro">
+
+            <p class="eyebrow">YOUR MOSHAVILLE EXPERIENCE</p>
+
+            <h1>Let's make your<br><em>visit memorable.</em></h1>
+
+            <p>
+                Tell us a little about your plans. Our team will
+                assist with availability and the next steps.
+            </p>
+
+            <div class="reservation-details">
+
+                <div>
+                    <i class="fas fa-clock"></i>
+                    <span>Check-in: 11:00–20:00</span>
+                </div>
+
+                <div>
+                    <i class="fas fa-calendar-check"></i>
+                    <span>Check-out: 11:00 (the day after)</span>
+                </div>
+
+                <div>
+                    <i class="fas fa-phone"></i>
+                    <span>Personal booking assistance</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="reservation-form-section">
+
+            <div class="reservation-form-heading">
+
+                <p class="eyebrow">RESERVATION REQUEST</p>
+
+                <h2>Enquiry details</h2>
+
+                <p>
+                    Complete the form below to send your enquiry.
+                </p>
+
+            </div>
+
+
+            <form id="reservation-form" class="form-card">
+
+                <h3 class="form-section-title">
+                    <span>01</span>
+                    Your enquiry
+                </h3>
+
+
+                <label>
+                    What would you like to enquire about?
+
+                    <select name="bookingType" id="booking-type" required>
+
+                        <option value="Overnight accommodation">
+                            Overnight accommodation
+                        </option>
+
+                        <option value="Long-stay accommodation">
+                            Long-stay accommodation
+                        </option>
+
+                        <option value="Day visit">
+                            Day visit
+                        </option>
+
+                        <option value="Hall / event">
+                            Hall / event
+                        </option>
+
+                        <option value="Catering">
+                            Catering
+                        </option>
+
+                    </select>
+                </label>
+
+
+                <label id="room-selection-label">
+                    Preferred room
+
+                    <select name="room" id="room-selection">
+
+                        <option value="">Choose a room</option>
+
+                        <option value="Classic Room">Classic Room</option>
+
+                        <option value="Twin Room">Twin Room</option>
+
+                        <option value="Long-Stay Room">Long-Stay Room</option>
+
+                    </select>
+                </label>
+
+
+                <h3 class="form-section-title">
+                    <span>02</span>
+                    Personal information
+                </h3>
+
+
+                <div class="form-two">
+
+                    <label>
+                        Full name
+
+                        <input
+                            type="text"
+                            name="name"
+                            placeholder="Your full name"
+                            autocomplete="name"
+                            required
+                        >
+                    </label>
+
+
+                    <label>
+                        Contact number
+
+                        <input
+                            type="tel"
+                            name="phone"
+                            placeholder="Your phone number"
+                            autocomplete="tel"
+                            required
+                        >
+                    </label>
+
+                </div>
+
+
+                <label>
+                    Home address
+
+                    <textarea
+                        name="address"
+                        rows="2"
+                        placeholder="Your residential address"
+                    ></textarea>
+                </label>
+
+
+                <label>
+                    Next of kin
+
+                    <input
+                        type="text"
+                        name="nextOfKin"
+                        placeholder="Next of kin's full name and contact number"
+                    >
+                </label>
+
+
+                <h3 class="form-section-title">
+                    <span>03</span>
+                    Visit information
+                </h3>
+
+
+                <div class="form-two">
+
+                    <label>
+                        Check-in / event date
+
+                        <input
+                            type="date"
+                            name="checkin"
+                            id="checkin"
+                        >
+                    </label>
+
+
+                    <label>
+                        Check-out date
+
+                        <input
+                            type="date"
+                            name="checkout"
+                            id="checkout"
+                        >
+                    </label>
+
+                </div>
+
+
+                <label>
+                    Preferred arrival time
+
+                    <input
+                        type="time"
+                        name="time"
+                        id="arrival-time"
+                    >
+                </label>
+
+
+                <div class="form-two">
+
+                    <label>
+                        Number of guests
+
+                        <input
+                            type="number"
+                            name="guests"
+                            min="1"
+                            placeholder="e.g. 2"
+                        >
+                    </label>
+
+
+                    <label>
+                        Your age
+
+                        <input
+                            type="number"
+                            name="age"
+                            min="1"
+                            max="120"
+                            placeholder="Your age"
+                        >
+                    </label>
+
+                </div>
+
+
+                <label>
+                    Special requirements
+
+                    <textarea
+                        name="details"
+                        id="special-requirements"
+                        rows="4"
+                        placeholder="Tell us about your requirements, event or preferred arrangements."
+                    ></textarea>
+                </label>
+
+
+                <div class="reservation-notice">
+
+                    <i class="fas fa-info-circle"></i>
+
+                    <p>
+                        Submitting this form sends an enquiry only.
+                        Your reservation is not confirmed until
+                        Moshaville verifies availability.
+                    </p>
+
+                </div>
+
+
+                <button class="btn btn-green reservation-submit" type="submit">
+
+                    <i class="fa-brands fa-whatsapp"></i>
+
+                    Continue to WhatsApp
+
+                    <i class="fas fa-arrow-right"></i>
+
+                </button>
+
+
+                <p class="fine-print">
+                    Overnight bookings do not require a deposit.
+                    Payment is made on arrival by cash, card or EFT,
+                    subject to confirmation.
+                </p>
+
+            </form>
+
+
+            <p
+                id="form-message"
+                class="form-message"
+                aria-live="polite"
+            ></p>
+
+        </section>
+
+    </main>
+
+
+    <footer class="site-footer compact-footer">
+
+    <div class="compact-footer-inner">
+
+        <p class="copyright">
+            &copy; 2026 Moshaville Garden Lodge. All rights reserved.
+        </p>
+
+        <p class="footer-credit">
+            Powered by <strong>NAKHOLU TECHNOLOGIES (Pty) Ltd</strong>
+            <em>in partnership with</em>
+            <strong>KATRIX (Pty).</strong>
+        </p>
+
+    </div>
+
+</footer>
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+            // ======================================
+            // ELEMENTS
+            // ======================================
+
+            const reservationForm =
+                document.getElementById("reservation-form");
+
+            const checkinInput =
+                document.getElementById("checkin");
+
+            const checkoutInput =
+                document.getElementById("checkout");
+
+            const bookingType =
+                document.getElementById("booking-type");
+
+            const roomSelection =
+                document.getElementById("room-selection");
+
+            const roomLabel =
+                document.getElementById("room-selection-label");
+
+            const detailsField =
+                document.getElementById("special-requirements");
+
+            const messageElement =
+                document.getElementById("form-message");
+
+            const whatsappNumber = "27837483419";
+
+
+            // ======================================
+            // URL PARAMETERS
+            // ======================================
+
+            const params = new URLSearchParams(
+                window.location.search
+            );
+
+
+            // ======================================
+            // AUTOMATIC ROOM SELECTION
+            // ======================================
+
+            const selectedRoom = params.get("room");
+
+            const validRooms = [
+                "Classic Room",
+                "Twin Room",
+                "Long-Stay Room"
+            ];
+
+            if (
+                selectedRoom &&
+                validRooms.includes(selectedRoom)
+            ) {
+
+                roomSelection.value = selectedRoom;
+
+                if (selectedRoom === "Long-Stay Room") {
+
+                    bookingType.value = "Long-stay accommodation";
+
+                } else {
+
+                    bookingType.value = "Overnight accommodation";
+
+                }
+
+            }
+
+
+            // ======================================
+            // AUTOMATIC HALL SELECTION
+            // ======================================
+
+            const validHalls = [
+                "Lapa / Thatch",
+                "Balcony",
+                "Prayer Hall",
+                "Conference Hall",
+                "Great Hall"
+            ];
+
+            const selectedHall = params.get("hall");
+
+            if (
+                selectedHall &&
+                validHalls.includes(selectedHall)
+            ) {
+
+                bookingType.value = "Hall / event";
+
+                detailsField.value =
+                    `I would like to enquire about booking the ${selectedHall}.`;
+
+            }
+
+
+            // ======================================
+// AUTOMATIC BOOKING TYPE SELECTION
+// ======================================
+
+const selectedType = params.get("type");
+
+if (selectedType === "day-visit") {
+
+    bookingType.value = "Day visit";
+
+}
+
+if (selectedType === "hall-event") {
+
+    bookingType.value = "Hall / event";
+
+    detailsField.value =
+        "I would like to enquire about hosting an event at Moshaville Garden Lodge.";
+
+}
+
+
+            // ======================================
+            // ROOM FIELD VISIBILITY
+            // ======================================
+
+            const updateRoomVisibility = () => {
+
+                const selectedType = bookingType.value;
+
+                const showRoom =
+                    selectedType === "Overnight accommodation" ||
+                    selectedType === "Long-stay accommodation";
+
+                roomLabel.style.display =
+                    showRoom ? "block" : "none";
+
+                if (!showRoom) {
+
+                    roomSelection.value = "";
+
+                }
+
+            };
+
+            bookingType.addEventListener(
+                "change",
+                updateRoomVisibility
+            );
+
+            updateRoomVisibility();
+
+
+            // ======================================
+            // DATE VALIDATION
+            // ======================================
+
+            const today = new Date();
+
+            const localToday = new Date(
+                today.getTime() -
+                today.getTimezoneOffset() * 60000
+            ).toISOString().split("T")[0];
+
+            checkinInput.min = localToday;
+            checkoutInput.min = localToday;
+
+
+            checkinInput.addEventListener("change", function () {
+
+                checkoutInput.min =
+                    checkinInput.value || localToday;
+
+                if (
+                    checkoutInput.value &&
+                    checkoutInput.value < checkinInput.value
+                ) {
+
+                    checkoutInput.value = "";
+
+                }
+
+            });
+
+
+            // ======================================
+            // FORM SUBMISSION
+            // ======================================
+
+            reservationForm.addEventListener("submit", function (event) {
+
+                event.preventDefault();
+
+                const formData = new FormData(reservationForm);
+
+                const getValue = name => {
+
+                    return String(
+                        formData.get(name) || ""
+                    ).trim();
+
+                };
+
+
+                const type = getValue("bookingType");
+
+                const room =
+                    getValue("room") || "Not specified";
+
+                const name = getValue("name");
+
+                const phone = getValue("phone");
+
+                const address =
+                    getValue("address") || "Not provided";
+
+                const nextOfKin =
+                    getValue("nextOfKin") || "Not provided";
+
+                const checkin =
+                    getValue("checkin") || "Not provided";
+
+                const checkout =
+                    getValue("checkout") || "Not provided";
+
+                const time =
+                    getValue("time") || "Not specified";
+
+                const guests =
+                    getValue("guests") || "Not specified";
+
+                const age =
+                    getValue("age") || "Not provided";
+
+                const details =
+                    getValue("details") || "None";
+
+                const hall =
+                    type === "Hall / event" && selectedHall &&
+                    validHalls.includes(selectedHall)
+                        ? selectedHall
+                        : "Not specified";
+
+
+                // ==================================
+                // VALIDATE ROOM SELECTION
+                // ==================================
+
+                if (
+                    (
+                        type === "Overnight accommodation" ||
+                        type === "Long-stay accommodation"
+                    ) &&
+                    !roomSelection.value
+                ) {
+
+                    messageElement.textContent =
+                        "Please select your preferred room.";
+
+                    roomSelection.focus();
+
+                    return;
+
+                }
+
+
+                // ==================================
+                // VALIDATE DATES
+                // ==================================
+
+                if (
+                    checkin !== "Not provided" &&
+                    checkout !== "Not provided" &&
+                    checkout < checkin
+                ) {
+
+                    messageElement.textContent =
+                        "Check-out date cannot be earlier than check-in date.";
+
+                    checkoutInput.focus();
+
+                    return;
+
+                }
+
+
+                // ==================================
+                // VALIDATE OVERNIGHT ARRIVAL TIME
+                // ==================================
+
+                if (
+                    (
+                        type === "Overnight accommodation" ||
+                        type === "Long-stay accommodation"
+                    ) &&
+                    time !== "Not specified" &&
+                    (time < "11:00" || time > "20:00")
+                ) {
+
+                    messageElement.textContent =
+                        "Arrival should be between 11:00 and 20:00.";
+
+                    return;
+
+                }
+
+
+                // ==================================
+                // WHATSAPP MESSAGE
+                // ==================================
+
+                const whatsappMessage =
+
+`Good day Moshaville Garden Lodge,
+
+I would like to make a reservation enquiry.
+
+ENQUIRY DETAILS
+
+Enquiry type: ${type}
+Preferred room: ${room}
+Preferred hall / venue: ${hall}
+
+PERSONAL INFORMATION
+
+Full name: ${name}
+Contact number: ${phone}
+Age: ${age}
+Home address: ${address}
+Next of kin: ${nextOfKin}
+
+VISIT INFORMATION
+
+Check-in / event date: ${checkin}
+Check-out date: ${checkout}
+Preferred arrival time: ${time}
+Number of guests: ${guests}
+
+SPECIAL REQUIREMENTS
+
+${details}
+
+Please confirm availability and provide further booking information.
+
+Thank you.`;
+
+
+                const whatsappLink =
+                    `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
+
+
+                messageElement.textContent =
+                    "Your enquiry is ready. Review the information in WhatsApp and press Send to submit it.";
+
+
+                window.open(
+                    whatsappLink,
+                    "_blank",
+                    "noopener,noreferrer"
+                );
+
+            });
+
+        });
+
+    </script>
+
+</body>
+</html>
